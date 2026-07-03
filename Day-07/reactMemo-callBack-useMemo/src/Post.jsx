@@ -1,12 +1,12 @@
 import React from "react";
 
-const Post = React.memo(({value})=>{
+const Post = React.memo(({add})=>{
 
     console.log("post render");
 
     return(
         <>
-        <h1>Hi, I am {value.name} and my age is {value.age}.</h1>
+        <h1>Hi, I am rehana and my age is 25 {add} .</h1>
         </>
     )
 })

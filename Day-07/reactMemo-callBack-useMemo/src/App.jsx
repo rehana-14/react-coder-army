@@ -48,9 +48,20 @@ function App() {
     console.log("Handle Click", count);
   }, [count]);
   
-  const obj = useMemo(()=>{
-    return {name:"Rehana", age:20};
-  }, []);
+  // const obj = useMemo(()=>{
+  //   return {name:"Rehana", age:20};
+  // }, []);
+
+  // function add(){
+  //   console.log("hello");
+  
+  // }
+
+  // const result = add();
+
+  const add = useCallback(()=>{
+    console.log("hallo");
+  },[]);
 
 
 
@@ -65,7 +76,7 @@ function App() {
     <h2>Total Prime Number: {prime}</h2>
     <Sum number={number}></Sum>
     <button onClick={handleClick}>Click</button>
-    <Post value = {obj}></Post>
+    <Post value = {add}></Post>
     </>
   )
 }
